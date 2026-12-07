@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Grade Calculator</title>
+    <link rel="stylesheet" href="./index.css" />
+    <script src="./index.js" defer></script>
+  </head>
+  <body>
+    <audio autoplay loop src="./assets/birds.mp3" id="birds"></audio>
+    <audio src="./assets/rain.mp3" id="rain"></audio>
+    <audio src="./assets/applause.wav" id="applause"></audio>
+    <h1>Grade Calculator</h1>
+    <form>
+      <div>
+        <label for="fullName">Full Name:</label
+        ><input
+          type="text"
+          id="fullName"
+          name="fullName"
+          autocomplete="off"
+          required
+        />
+        <p class="error">
+          Error: The name must contain only letters and spaces
+        </p>
+      </div>
+      <div>
+        <label for="first">First Exam (20%)</label
+        ><input
+          type="text"
+          id="first"
+          name="first"
+          autocomplete="off"
+          required
+        />
+        <p class="error">Error: You must enter a mark between 0-20</p>
+      </div>
+      <div>
+        <label for="second">Second Exam (20%)</label
+        ><input
+          type="text"
+          id="second"
+          name="second"
+          autocomplete="off"
+          required
+        />
+        <p class="error">Error: You must enter a mark between 0-20</p>
+      </div>
+      <div>
+        <label for="final">Final Exam (50%)</label
+        ><input
+          type="text"
+          id="final"
+          name="final"
+          autocomplete="off"
+          required
+        />
+        <p class="error">Error: You must enter a mark between 0-50</p>
+      </div>
+      <div>
+        <label for="participation">Participation (0-10)</label>
+        <select
+          id="participation"
+          name="participation"
+          autocomplete="off"
+          required
+        >
+          <option value="0">0</option>
+          <option value="1">1</option>
+          <option value="2">2</option>
+          <option value="3">3</option>
+          <option value="4">4</option>
+          <option value="5">5</option>
+          <option value="6">6</option>
+          <option value="7">7</option>
+          <option value="8">8</option>
+          <option value="9">9</option>
+          <option value="10">10</option>
+        </select>
+      </div>
+      <fieldset>
+        <legend>Absences</legend>
+        <div>
+          <label for="lt7">&lt;7</label
+          ><input
+            type="radio"
+            id="lt7"
+            name="absences"
+            value="<=7"
+            autocomplete="off"
+            required
+          />
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend></legend>
+        <div>
+          <label for="gt7">&ge;7</label
+          ><input
+            type="radio"
+            id="gt7"
+            name="absences"
+            value=">=7"
+            autocomplete="off"
+            required
+          />
+        </div>
+      </fieldset>
+      <button class="showResult">Show Result</button>
+    </form>
+  </body>
+</html>
